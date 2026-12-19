@@ -57,8 +57,9 @@ def generate_certificate(S, b, mags=None, estimation=None, walk=None):
         for s in steps: prod *= g[abs(s)]
         cert["magnitudes"] = {str(p): str(v) for p, v in g.items()}
         cert["separating_moment"]["exact_difference_abs"] = str(2 ** (ell + 1) * abs(prod))
-        # coloured cycle (the coloured-cycle construction): only the designed matching changes sign, difference 2 prod g (odd length,
-        # three colours) or 4 prod g (even length, two colours)
+        # coloured cycle (the coloured-cycle construction) along the minimal odd separating walk under isotropic lags: only the
+        # designed matching changes sign, difference 2 prod g (odd length, three colours) or 4 prod g (even length,
+        # two colours); non-minimal walks can pick up further sign-changing Wick matchings
         cert["estimation_motif"]["exact_difference_abs"] = str((2 if ell % 2 else 4) * abs(prod))
     if estimation is not None: cert["estimation"] = estimation
     return cert
