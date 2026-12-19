@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "MotifDepth: minimum edge-moment order for dynamic networks"
+authors:
+  - family-names: Tuncer
+    given-names: Turker
+  - family-names: Baygin
+    given-names: Mehmet
+  - family-names: Dogan
+    given-names: Sengul
+version: "1.1.0"
+date-released: "2026-12-19"
+license: "MIT"
+repository-code: "https://github.com/mhmtbygn/MotifDepth"

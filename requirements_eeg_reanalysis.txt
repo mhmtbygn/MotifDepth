@@ -1,0 +1,7 @@
+# Executed Python 3.12.16 environment
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+pandas==2.2.3
+# eeg_loso_field4.py (participant-held-out runs) was executed with Python 3.13.18:
+# numpy==2.5.3 scipy==1.18.1 scikit-learn==1.10.0
